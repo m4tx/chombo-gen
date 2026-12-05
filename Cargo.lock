@@ -388,7 +388,7 @@ version = "0.1.0"
 dependencies = [
  "base64 0.23.1",
  "chombo-gen-common",
- "gloo-net 0.7.0",
+ "gloo-net 0.8.0",
  "serde",
  "wasm-bindgen",
  "wasm-bindgen-futures",
@@ -1231,9 +1231,9 @@ dependencies = [
 
 [[package]]
 name = "gloo-net"
-version = "0.7.0"
+version = "0.8.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "a6420f887c48417e9e86c6cf61274eb231830cccc100e49613f7952e269a1fe1"
+checksum = "ca0d014b3eb3645bf8e44000afb0ed0faf33b42bec5f463fa9d233b7da45feac"
 dependencies = [
  "futures-channel",
  "futures-core",
